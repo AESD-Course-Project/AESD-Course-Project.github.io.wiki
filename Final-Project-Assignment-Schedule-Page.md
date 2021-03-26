@@ -17,7 +17,7 @@ Please use these status icons for the status column:
 ## Project Backlog
 | Target Milestone | Status             | Owner            | Issue Link       |
 | ---------------- | -------------      | ---------------- | ---------------- |
-| Sprint 1     | :x:  | Zach              | [Yocto Environment Setup](https://github.com/cu-ecen-5013/final-project-assignment-dwalkes/issues/1) |
+| Sprint 1     | :x:  | Caleb              | [Yocto Environment Setup](https://github.com/cu-ecen-5013/final-project-assignment-dwalkes/issues/1) |
 | Sprint 1     | :heavy_plus_sign:  | Arpit              | [Arduino Environment Setup](https://github.com/cu-ecen-5013/final-project-arpit6232/issues/1) |
 | Sprint 1     | :heavy_plus_sign:  | Arpit              | [Port Tensorflow-1.0 code base to Tensorflow-2.0](https://github.com/cu-ecen-5013/final-project-arpit6232/issues/2) |
-| Sprint 1     | :x:  | Caleb              | [DansAESDAwesomeApp initial implementation](https://github.com/cu-ecen-5013/final-project-assignment-dwalkes/issues/3) |
+| Sprint 1     | :x:  | Zach              | [Communication README's](https://github.com/cu-ecen-5013/final-project-assignment-dwalkes/issues/3) |
