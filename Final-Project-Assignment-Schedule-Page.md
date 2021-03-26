@@ -1,7 +1,7 @@
 This page is a template for final project related scheduling tasks
 
-## Helpful markdown links:
-[organizing-information-with-tables](https://help.github.com/en/articles/organizing-information-with-tables)
+## Project Board
+[Sprint Schedule](https://github.com/AESD-Course-Project/AESD-Course-Project.github.io/projects/1)
 
 ## Status Icons
 Please use these status icons for the status column:
