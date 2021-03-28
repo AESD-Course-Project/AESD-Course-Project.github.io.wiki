@@ -58,34 +58,13 @@ Intended hardware platforms for this project:
 - Caleb: Yocto Image Setup and build for Jetson Tegra
 - Zach: Communication Between Subsystems (Serial/I2C/USB/Bluetooth)
   - serial communication between subsystems
-  - GPIO communication to show successful inferencing... how it interfaces to BSP
+  - GPIO communication to show successful inferencing
   - Trigger on board LED for demonstration purposes
 - Arpit: Machine Learning Framework and TinyML Setup for setup
   - Dive Deep into Tiny Machine Learning
   - Integrate Arduino Nano BLE and OV7675 Camera to detect Person in frame
-  - 
-
-* Things left -> Alarm driver, alarm hardware, Kernel Modules devel ...
-
 
 ## Schedule Page
 
 - [Project Schedule](https://github.com/AESD-Course-Project/AESD-Course-Project.github.io/wiki/Final-Project-Assignment-Schedule-Page)
-
-<!-- ### Communication Between Subsystems
-Couple of options:
-
-* Serial communication between Jetson and Arduino
-  * Simplist electrical connection, connect USBA on Jetson to MicroUSB on Arduino
-  * Use TTY device on Jetson to communicate serially with Arduino
-  * Could create our own daemon to interact with the TTY device
-
-* I2C between Jetson and Arduino
-  * Lower level protocol, but still supported by both ends
-  * Would need to research how to interact with I2C communication from linux on Jetson
-
-* Potential Stretch (and a big stretch at that)
-  * Install WiFi/Bluettoth network card onto Jetson board
-  * Communicate with Arduino over Bluetooth 
-  * https://www.jetsonhacks.com/2019/04/08/jetson-nano-intel-wifi-and-bluetooth/ -->
 
