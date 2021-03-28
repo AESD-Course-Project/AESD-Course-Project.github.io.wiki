@@ -9,7 +9,7 @@ permalink: ./
 ## Block Diagrams
 
 ### Hardware Block Diagrams
-> **_NOTE:_**  TODO
+![HW_BlockDiag](HW_BlockDiag.svg)
 
 ### Software Block Diagrams 
 > **_NOTE:_**  TODO
