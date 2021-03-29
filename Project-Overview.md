@@ -46,11 +46,12 @@ Intended hardware platforms for this project:
 - [Flashing Image to SD Card](https://github.com/cu-ecen-5013/buildroot-assignments-base/wiki/Flashing-Images-to-SDCard)
 
 ## Source Code Organization 
-- [Project Overview](https://github.com/AESD-Course-Project/AESD-Course-Project.github.io/blob/gh-pages/README.md)
+- [Project Webpage](https://github.com/AESD-Course-Project/AESD-Course-Project.github.io): Dynamically Generated Documentation
+- [Project Overview](https://github.com/AESD-Course-Project/AESD-Course-Project.github.io/blob/gh-pages/README.md): Project Synopsis
 - [Project Schedule](https://github.com/AESD-Course-Project/AESD-Course-Project.github.io/wiki/Final-Project-Assignment-Schedule-Page)
-- [Caleb's Repository](https://github.com/cu-ecen-5013/final-project-CalebProvost)
-- [Arpit's Repository](https://github.com/cu-ecen-5013/final-project-arpit6232)
-- [Zach's Repository](https://github.com/cu-ecen-5013/final-project-ZachTurner07)
+- [Caleb's Repository](https://github.com/cu-ecen-5013/final-project-CalebProvost): One-click-build script Focused
+- [Arpit's Repository](https://github.com/cu-ecen-5013/final-project-arpit6232): Image Development Focused
+- [Zach's Repository](https://github.com/cu-ecen-5013/final-project-ZachTurner07): Driver & Module Code Focused
 
 ## Group's Overview 
 ### Team Project Members 
