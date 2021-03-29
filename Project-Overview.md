@@ -82,7 +82,7 @@ Intended hardware platforms for this project:
 
 
 ## Schedule Page
-- [Project Schedule](./Project-Schedule.md)  
+- [Project Schedule](../Project-Schedule)  
 
 
 <!-- ### Communication Between Subsystems
