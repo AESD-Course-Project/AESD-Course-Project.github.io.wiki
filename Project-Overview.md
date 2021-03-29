@@ -4,7 +4,7 @@ title: AESD Course Project
 ---  
 
 ## Overview 
-This project intends to deal with integrating and building a object detection framework and its dectection based on camera and peripheral micro-controller  (Arduino BLE 33 mBed) connected to a NVIDIA Jetson Nano acting as a hub. For the purpose of demonstration we would be attaching a low power camera attached to the micro-controller to act as an inference engine built over Machine Learning Framework to interact with Jetson Nano and form a feedback loop to alarm a system of detection of person in frame of camera. The aim of this project is to train a machine learning model and deploy over low-power, low-memory micro-controllers and form feedback system of the Embedded Network Hub (Jetson). This would include bringing up completely independent hardware which includes the controlling unit, sensors, and software bring up, which includes Operating systems, communication protocols, coding styles, and languages. This type of implementation reduces and to some extent completely removes the inter-dependency of the hardware setup.
+This project intends to deal with integrating and building a object detection framework and its dectection based on camera and peripheral micro-controller  (Arduino BLE 33 mBed) connected to a NVIDIA Jetson Nano acting as a hub. For the purpose of demonstration we would be attaching a low power camera attached to the micro-controller to act as an inference engine built over Machine Learning Framework to interact with Jetson Nano and form a feedback loop to alarm a system of detection of person in frame of camera. The aim of this project is to train a machine learning model and deploy over low-power, low-memory micro-controllers and form feedback system of the Embedded Network Hub (Jetson). This would include bringing up completely independent hardware which includes the controlling unit, sensors, and software bring up, which includes Operating systems, communication protocols, coding styles, and languages.
 
 Using low-level micro-controllers is cheap and provides more opportunity (future goal) to scale the product under development and testing providing both financial and engineering benefits. 
 
@@ -16,7 +16,7 @@ Major Goals:
 - Running Tegra-demo-distro with Arduino Setup.
 - Setup Camera board and Communication.
 - Build deep-stream or opencv (hardware accelerated) running on Jetson Nano. 
-- Run AI Image recognition project working with on image on Host/Hub (Jetson) and Arduino BLE 33 with Camera. 
+- Run AI Image recognition project working with on image on Host/Hub (Jetson) and/or Arduino BLE 33 with Camera. 
 
 System works as a hard real time system, which captures camera feed at set time interval irrespective of how much time the sensors take to send data over to Nano. The overaching goal of this project would be create a Hub and Client mechanism such that machine learning can be deployed on micro-controllers with and without GPU's. 
 
@@ -82,7 +82,7 @@ Intended hardware platforms for this project:
 
 
 ## Schedule Page
-- [Project Schedule](../Project-Schedule)  
+- [Project Schedule](https://github.com/AESD-Course-Project/AESD-Course-Project.github.io/wiki/Project-Schedule)  
 
 
 <!-- ### Communication Between Subsystems
