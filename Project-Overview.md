@@ -66,5 +66,5 @@ Intended hardware platforms for this project:
 
 ## Schedule Page
 
-- [Project Schedule](https://github.com/AESD-Course-Project/AESD-Course-Project.github.io/wiki/Final-Project-Assignment-Schedule-Page)
+- [Project Schedule](https://github.com/AESD-Course-Project/AESD-Course-Project.github.io/wiki/Project-Schedule)
 
