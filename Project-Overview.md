@@ -60,7 +60,7 @@ Intended hardware platforms for this project:
   - serial communication between subsystems
   - GPIO communication to show successful inferencing
   - Trigger on board LED for demonstration purposes
-- Arpit: Machine Learning Framework and TinyML Setup for setup
+- Arpit: Machine Learning Framework and TinyML Integration
   - Tiny Machine Learning deploying framework
   - Integrate Micro-controller peripheral and Jetson to detect Person in frame. 
   - Yocto dev for peripheral analysis 
