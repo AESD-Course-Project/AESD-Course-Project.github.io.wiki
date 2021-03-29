@@ -51,11 +51,11 @@ Intended hardware platforms for this project:
 - Init Scripts and Rootfs Overlays
 
 ## New Content 
-- [Yocto Image for Jetson Nano](./install_jetson_yocto.md) 
+- [Yocto Image for Jetson Nano](https://github.com/AESD-Course-Project/AESD-Course-Project.github.io/tree/gh-pages/src/install_jetson_yocto.md) <sub>[Markdown](https://github.com/AESD-Course-Project/AESD-Course-Project.github.io/tree/gh-pages/src/install_jetson_yocto.md)</sub> 
 - Creating Modules and scripts for Arduino BLE 33 
-- [Interface for Jetson and Arduino](./arduino_setup.md)
+- [Interface for Jetson and Arduino](https://github.com/AESD-Course-Project/AESD-Course-Project.github.io/tree/gh-pages/src/arduino_setup.md) <sub>[Markdown](https://github.com/AESD-Course-Project/AESD-Course-Project.github.io/tree/gh-pages/src/arduino_setup.md)</sub>
 - Deplying Tiny Machine Learning (TinyML)
-- [Case study for TinyML](./TinyML.md)
+- [Case study for TinyML](https://github.com/AESD-Course-Project/AESD-Course-Project.github.io/tree/gh-pages/src/TinyML.md) <sub>[Markdown](https://github.com/AESD-Course-Project/AESD-Course-Project.github.io/tree/gh-pages/src/TinyML.md)</sub>
 
 ## Shared Material 
 - [Flashing Image to SD Card](https://github.com/cu-ecen-5013/buildroot-assignments-base/wiki/Flashing-Images-to-SDCard)
