@@ -1,7 +1,6 @@
 ---
 layout: default
 title: AESD Course Project
-permalink: ./
 ---
 
 # AESD 5713 Final Course Project
@@ -9,13 +8,13 @@ permalink: ./
 ## Block Diagrams
 
 ### Hardware Block Diagrams
-![HW_BlockDiag](HW_BlockDiag.svg)
+![HW Block Diag](http://interactive.blockdiag.com/image?compression=deflate&encoding=base64&src=eJxLyslPzk7JTExXqOZSUEgvyi8tALMUFHISk1JzFGwVlByLUkoz8_KVrMHCzom5qUWJCrp2CkrO-bm5Cv6lJUoK0QjFnkqxIIW1QIykAK7cMw9ZNUgoMS8FogWr5SGp6UWJUKsRJoCM88_TTcpPLEpR8HF1QTbTNz-lNCcVYqQCmjKIy2oBSKdD0g)  
 
 ### Software Block Diagrams 
-> **_NOTE:_**  TODO
+![SW Block Diag](https://mermaid.ink/svg/eyJjb2RlIjoic3RhdGVEaWFncmFtLXYyXG4gICAgc3RhdGUgXCJDYW1lcmEgRGF0YSBGZWVkXCIgYXMgQ2FtZXJhXG5cbiAgICBzdGF0ZSBBcmR1aW5vIHtcbiAgICAgICAgQ2FtZXJhIC0tPiBBcmR1aW5vQUlcbiAgICAgICAgc3RhdGUgQXJkdWlub0FJIHtcbiAgICAgICAgICAgIFByb2Nlc3NGZWVkIC0tPiBJc0h1bWFuXG4gICAgICAgICAgICBJc0h1bWFuIC0tPiBQcm9jZXNzRmVlZCA6IE5vXG4gICAgICAgICAgICBJc0h1bWFuIC0tPiBTZW5kQ01EIDogWWVzXG4gICAgICAgIH1cbiAgICAgICAgU2VuZENNRCAtLT4gTm9kZVxuXG4gICAgfVxuICAgIHN0YXRlIFRlZ3JhIHtcbiAgICAgICAgTm9kZSAtLT4gU2Nyb2xsTG9ja09mZlxuICAgIH1cbiIsIm1lcm1haWQiOnt9LCJ1cGRhdGVFZGl0b3IiOmZhbHNlfQ)
 
 ### Functional Block Diagrams
-> **_NOTE:_**  TODO
+See Software Block Diagram
 
 ## Target Build System 
 We intend to use Yocto as the bring up tool to generate Linux image on NVIDIA Jetson Nano.
