@@ -43,7 +43,7 @@ Intended hardware platforms for this project:
 - [Case study for TinyML](https://github.com/AESD-Course-Project/AESD-Course-Project.github.io/tree/gh-pages/docs/TinyML.md)
 
 ## Shared Material 
-- [Flashing Image to SD Card](https://github.com/cu-ecen-5013/buildroot-assignments-base/wiki/Flashing-Images-to-SDCard)
+- [Flashing Image to SD Card](https://github.com/OE4T/meta-tegra/wiki/Flashing-the-Jetson-Dev-Kit)
 
 ## Source Code Organization 
 - [Project Webpage](https://github.com/AESD-Course-Project/AESD-Course-Project.github.io): Dynamically Generated Documentation
