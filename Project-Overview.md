@@ -61,8 +61,10 @@ Intended hardware platforms for this project:
   - GPIO communication to show successful inferencing
   - Trigger on board LED for demonstration purposes
 - Arpit: Machine Learning Framework and TinyML Setup for setup
-  - Dive Deep into Tiny Machine Learning
-  - Integrate Arduino Nano BLE and OV7675 Camera to detect Person in frame
+  - Tiny Machine Learning deploying framework
+  - Integrate Micro-controller peripheral and Jetson to detect Person in frame. 
+  - Yocto dev for peripheral analysis 
+
 
 ## Schedule Page
 
