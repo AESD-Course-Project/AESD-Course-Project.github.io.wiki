@@ -42,7 +42,13 @@ Intended hardware platforms for this project:
 - [OV7675 Camera](https://www.arducam.com/docs/camera-breakout-board/0-3mp-ov7675/)
 
 ## Open Source Projects 
-- [Open Soruce Projects](https://github.com/cu-ecen-5013/final-project-arpit6232/blob/main/docs/open_source_projects.md)
+- [Tensorflow](https://github.com/tensorflow/tensorflow)
+- [Tensorflow Lite](https://github.com/tensorflow/tflite-support)
+- [Tensorflow Micro](https://github.com/tensorflow/tensorflow/tree/master/tensorflow/lite/micro)
+- [Meta Tegra for Yocto](https://github.com/OE4T/meta-tegra)
+- [Arduino CLI](https://github.com/arduino/arduino-cli)
+- [Arduino IDE](https://github.com/arduino/Arduino)
+- [TinyML](https://www.oreilly.com/library/view/tinyml/9781492052036/)
 
 ## Previously Used Content
 - Yocto
