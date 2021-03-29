@@ -69,7 +69,7 @@ Intended hardware platforms for this project:
 ## Source Code Organization 
 - [Project Webpage](https://AESD-Course-Project.github.io): Dynamically Generated Documentation
 - [Project Overview](./): Project Synopsis
-- [Project Schedule](../Project-Schedule)
+- [Project Schedule](Project-Schedule)
 - [Caleb's Repository](https://github.com/cu-ecen-5013/final-project-CalebProvost): One-click-build script Focused
 - [Arpit's Repository](https://github.com/cu-ecen-5013/final-project-arpit6232): Image Development Focused
 - [Zach's Repository](https://github.com/cu-ecen-5013/final-project-ZachTurner07): Driver & Module Code Focused
@@ -88,7 +88,7 @@ Intended hardware platforms for this project:
 
 
 ## Schedule Page
-- [Project Schedule](../Project-Schedule)  
+- [Project Schedule](Project-Schedule)  
 
 
 <!-- ### Communication Between Subsystems
