@@ -61,9 +61,9 @@ Intended hardware platforms for this project:
 - [Flashing Image to SD Card](https://github.com/cu-ecen-5013/buildroot-assignments-base/wiki/Flashing-Images-to-SDCard)
 
 ## Source Code Organization 
-- [Project Webpage](AESD-Course-Project.github.io): Dynamically Generated Documentation
-- [Project Overview](./Project-Overview.md): Project Synopsis
-- [Project Schedule](./Project-Schedule.md)
+- [Project Webpage](https://AESD-Course-Project.github.io): Dynamically Generated Documentation
+- [Project Overview](./): Project Synopsis
+- [Project Schedule](../Project-Schedule)
 - [Caleb's Repository](https://github.com/cu-ecen-5013/final-project-CalebProvost): One-click-build script Focused
 - [Arpit's Repository](https://github.com/cu-ecen-5013/final-project-arpit6232): Image Development Focused
 - [Zach's Repository](https://github.com/cu-ecen-5013/final-project-ZachTurner07): Driver & Module Code Focused
@@ -82,7 +82,7 @@ Intended hardware platforms for this project:
 
 
 ## Schedule Page
-- [Project Schedule](Project-Schedule.md)  
+- [Project Schedule](./Project-Schedule.md)  
 
 
 <!-- ### Communication Between Subsystems
