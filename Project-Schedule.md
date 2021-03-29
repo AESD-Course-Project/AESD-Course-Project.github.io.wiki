@@ -17,7 +17,7 @@ The Course Project's [Projects](https://github.com/AESD-Course-Project/AESD-Cour
 | [Define Communication IO](https://github.com/AESD-Course-Project/AESD-Course-Project.github.io/issues/7)    | Zach Turner    | Mar 29th | :x: | April 4 |
 | [Get Nano demo running](https://github.com/AESD-Course-Project/AESD-Course-Project.github.io/issues/6)                     | Arpit Savarkar | Mar 27th | :heavy_plus_sign: | April 4 |
 | [Arduino Setup Script post build](https://github.com/AESD-Course-Project/AESD-Course-Project.github.io/issues/4)    |  | Mar 31 | :x: | N/A |
-| **SPRINT 2**                                       | **ALL** | **START DATE: Jan 8** | :x: | **JAN 14** |
+| **SPRINT 2**                                       | **ALL** | **START DATE: April 5** | :x: | **April 11** |
 
 
 ## Icon Legend
