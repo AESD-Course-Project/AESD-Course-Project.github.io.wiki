@@ -37,9 +37,9 @@ Intended hardware platforms for this project:
 - Init Scripts and Rootfs Overlays
 
 ## New Content 
-- Yocto Image for Jetson Nano 
-- Creating Modules for Arduino BLE 33 
-- USB Interface for Jetson and Arduino
+- [Yocto Image for Jetson Nano](docs/install_jetson_yocto.md) 
+- Creating Modules and scripts for Arduino BLE 33 
+- [Interface for Jetson and Arduino](docs/arduino_setup.md)
 - Deplying Tiny Machine Learning (TinyML)
 - [Case study for TinyML](https://github.com/AESD-Course-Project/AESD-Course-Project.github.io/tree/gh-pages/docs/TinyML.md)
 
