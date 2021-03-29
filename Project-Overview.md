@@ -51,19 +51,19 @@ Intended hardware platforms for this project:
 - Init Scripts and Rootfs Overlays
 
 ## New Content 
-- [Yocto Image for Jetson Nano](install_jetson_yocto.md) 
+- [Yocto Image for Jetson Nano](./install_jetson_yocto.md) 
 - Creating Modules and scripts for Arduino BLE 33 
-- [Interface for Jetson and Arduino](arduino_setup.md)
+- [Interface for Jetson and Arduino](./arduino_setup.md)
 - Deplying Tiny Machine Learning (TinyML)
-- [Case study for TinyML](TinyML.md)
+- [Case study for TinyML](./TinyML.md)
 
 ## Shared Material 
 - [Flashing Image to SD Card](https://github.com/cu-ecen-5013/buildroot-assignments-base/wiki/Flashing-Images-to-SDCard)
 
 ## Source Code Organization 
 - [Project Webpage](AESD-Course-Project.github.io): Dynamically Generated Documentation
-- [Project Overview](Project-Overview.md): Project Synopsis
-- [Project Schedule](Project-Schedule.md)
+- [Project Overview](./Project-Overview.md): Project Synopsis
+- [Project Schedule](./Project-Schedule.md)
 - [Caleb's Repository](https://github.com/cu-ecen-5013/final-project-CalebProvost): One-click-build script Focused
 - [Arpit's Repository](https://github.com/cu-ecen-5013/final-project-arpit6232): Image Development Focused
 - [Zach's Repository](https://github.com/cu-ecen-5013/final-project-ZachTurner07): Driver & Module Code Focused
