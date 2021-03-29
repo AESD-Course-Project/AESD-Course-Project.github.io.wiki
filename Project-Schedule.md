@@ -12,12 +12,12 @@ The Course Project's [Projects](https://github.com/AESD-Course-Project/AESD-Cour
    
 | Task (milestone linked)  |     Responsibility     |     Target Date     |     Status |     New Expected<br/>Completion Date     |
 |           :---           |         :----:         |        :----:       |    :----:    |                  :----:                  |
-| **SPRINT 1**                                       | **ALL** | **START DATE: Mar 28** |  | **April 29** |
+| **SPRINT 1**                                       | **ALL** | **START DATE: Mar 28** | :heavy_plus_sign: | **April 29** |
 | [Yocto on Jetson Nano](https://github.com/AESD-Course-Project/AESD-Course-Project.github.io/issues/5)                                         | Caleb Provost  | Mar 29th | :heavy_plus_sign: | April 4 |
 | [Define Communication IO](https://github.com/AESD-Course-Project/AESD-Course-Project.github.io/issues/7)    | Zach Turner    | Mar 29th | :x: | April 4 |
 | [Get Nano demo running](https://github.com/AESD-Course-Project/AESD-Course-Project.github.io/issues/6)                     | Arpit Savarkar | Mar 27th | :heavy_plus_sign: | April 4 |
 | [Arduino Setup Script post build](https://github.com/AESD-Course-Project/AESD-Course-Project.github.io/issues/4)    |  | Mar 31 | :x: | N/A |
-| **SPRINT 2**                                       | **ALL** | **START DATE: Jan 8** | &#9745;&#65039; | **JAN 14** |
+| **SPRINT 2**                                       | **ALL** | **START DATE: Jan 8** | :x: | **JAN 14** |
 
 
 ## Icon Legend
