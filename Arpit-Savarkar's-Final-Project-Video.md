@@ -1,6 +1,6 @@
 # Overview
 
-This page provide's an overview of Arpit Savarkar contribution to the AESD Final Project <Projectname>
+This page provide's an overview of Arpit Savarkar contribution to the AESD Final Project to Setup Tiny Machine Learning on Arduino Nano 33 BLE Sense without IDE, over Cross compiler to talk to NVIDIA Jetson Nano : [Link to Video](https://drive.google.com/file/d/18ciKNH52RVWI6e7lmfBIayOLS7DNKMx1/view?usp=sharing)
 
 # Video Outline
 See <TODO: insert link to video>
