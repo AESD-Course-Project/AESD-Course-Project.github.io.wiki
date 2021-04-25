@@ -6,7 +6,9 @@ This page provides an overview of Zach Turner's contribution to the AESD Final P
 See <TODO: insert link to video>
 
 The video demonstrates:
-* TODO
+* cross-compiling application from host machine to target board
+* serial communication between Nvidia Jetson and Arduino
+* Logging serial messages from human recognition on Nvidia Jetson
 
 ## Challenges
 My most difficult challenge when implementing this project were:
