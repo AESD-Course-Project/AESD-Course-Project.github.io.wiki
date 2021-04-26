@@ -23,4 +23,3 @@ The most important topics I learned from this project were:
 * Serial communication using linux system calls are as simple as file read/writes because devices are files in the linux filesystem.
 * Configuring a serial device from an appplication using the `termio` API.
 * Creating a server/client communication ICD and implementing the read/write between subsystems to facilitate transitioning between states.
-
